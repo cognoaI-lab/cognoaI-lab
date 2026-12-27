@@ -5,7 +5,7 @@
 ![lab](https://img.shields.io/badge/Cogno%20AI%20Lab-跟生命同一步调-B91C1C?style=for-the-badge) ![live](https://img.shields.io/badge/breathing--core-711h%20live-B45309?style=for-the-badge) ![deps](https://img.shields.io/badge/zero--deps-Node%2018%2B-78350F?style=for-the-badge) ![open](https://img.shields.io/badge/open%20source-3%20repos-7C2D12?style=for-the-badge)
 
 > [!IMPORTANT]
-> **第一次来，30 秒看懂：** 我们把一颗连续跑了 <mark>**711 小时**</mark> 的节律内核开源了。
+> **第一次来，30 秒看懂：** 我们把一颗连续跑了 **711 小时** 的节律内核开源了。
 > 它**不调大模型、不联网、零依赖**，3 分钟能在自己电脑上跑起来，还能看见它 30 天的真实曲线和体检表。
 > 想看**能跑的东西** → [呼吸之芯](https://github.com/cognoaI-lab/breathing-core)　·　想看**为什么这么做** → [理念倡议](https://github.com/cognoaI-lab/CognoAI-Whitepaper)　·　想看**用在哪儿** → [III STUDIO](https://iii-studio.app.workbuddy.host/?sharecode=RSGKU6U52T)
 
