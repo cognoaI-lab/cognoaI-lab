@@ -21,7 +21,7 @@
 
 | 仓库 | 一句话 | 你能带走什么 | 入口 |
 |---|---|---|---|
-| **breathing-core** | 连续呼吸 **711 小时** 的开源节律内核 | 零依赖代码、实时接口、30 天曲线与体检报告 | [打开仓库](https://github.com/cognoaI-lab/breathing-core) |
+| **breathing-core** | 连续呼吸 **711 小时** 的开源节律内核 | 零依赖代码、实时接口、30 天曲线，以及**四个真实作品的有它/没它图文对照** | [打开仓库](https://github.com/cognoaI-lab/breathing-core) |
 | **CognoAI-Whitepaper** | 上面这套做法的主张，以及视觉标识 | 一篇说人话的理念倡议、可复现的 Logo 代码 | [读倡议](https://github.com/cognoaI-lab/CognoAI-Whitepaper) |
 | **III STUDIO** | 把同一颗心跳接进真实页面的实验场 | 声音现场、小剧场、世界页等可交互作品 | [看现场](https://iii-studio.app.workbuddy.host/?sharecode=RSGKU6U52T) |
 
